@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منوی دیجیتال NOMA Café</title>
+<meta name="description" content="منوی دیجیتال NOMA Café: قهوه گرم و سرد، نوشیدنی‌ها و دسرهای دست‌ساز. قیمت‌ها فرضی هستند.">
+<meta name="theme-color" content="rgb(43, 30, 23)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Vazirmatn:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --cream:hsl(40,42%,94%);
+  --beige:hsl(36,30%,86%);
+  --sand:hsl(34,26%,68%);
+  --brown:hsl(22,28%,30%);
+  --espresso:hsl(20,36%,13%);
+  --white:hsl(42,55%,98%);
+  --display:"Aref Ruqaa","Vazirmatn",serif;
+  --body:"Vazirmatn",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--espresso);font-family:var(--body);line-height:1.9;-webkit-font-smoothing:antialiased}
+h1,h2,p,ul{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.wrap{width:min(860px,100% - 2.5rem);margin-inline:auto}
+.top{background:var(--espresso);color:var(--white);padding-block:1.1rem}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-weight:700;letter-spacing:.18em;text-decoration:none;direction:ltr}
+.brand span{font-weight:300;margin-inline-start:.45em;letter-spacing:.05em}
+.back{font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:2px}
+.intro{padding-block:3.5rem 1.5rem}
+h1{font-family:var(--display);font-size:clamp(2.4rem,7vw,3.8rem);line-height:1.5}
+.intro p{color:var(--brown);margin-top:.5rem}
+.tools{position:sticky;top:0;z-index:5;background:var(--cream);padding-block:1rem;border-bottom:1px solid var(--beige)}
+.tabs{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.5rem;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:.3rem 1.2rem;border-radius:999px;border:1px solid var(--sand);background:transparent;color:inherit;font:inherit;font-size:.92rem;cursor:pointer;transition:background .25s,color .25s}
+.tab:hover{background:var(--beige)}
+.tab[aria-pressed="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--white)}
+.search{width:100%;min-height:46px;margin-top:.5rem;padding:.4rem 1.1rem;border:1px solid var(--sand);border-radius:999px;background:var(--white);font:inherit;color:inherit}
+.search::placeholder{color:var(--brown);opacity:.7}
+.group{padding-top:2.75rem}
+h2{font-family:var(--display);font-size:1.9rem;line-height:1.6;margin-bottom:.5rem}
+.item{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding-block:1.1rem;border-bottom:1px solid var(--beige)}
+.item b{font-weight:700;font-size:1.08rem}
+.item p{grid-column:1;color:var(--brown);font-size:.93rem}
+.price{grid-row:1;grid-column:2;font-weight:500;white-space:nowrap}
+.price small{font-weight:300;font-size:.78rem;margin-inline-start:.25rem;color:var(--brown)}
+.tag{display:inline-block;margin-inline-start:.6rem;padding:0 .6rem;font-size:.74rem;font-weight:500;border:1px solid var(--sand);border-radius:999px;color:var(--brown)}
+.empty{padding-block:3rem;text-align:center;color:var(--brown)}
+.foot{margin-top:4rem;padding-block:2rem;background:var(--espresso);color:var(--white);font-size:.88rem}
+.foot p{opacity:.8}
+@media (max-width:520px){
+  .item{grid-template-columns:1fr}
+  .price{grid-row:auto;grid-column:1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="NOMA Café، رفتن به سایت اصلی">NOMA<span>Café</span></a>
+    <a class="back" href="index.html">بازگشت به سایت</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>منوی نوما</h1>
+    <p>منو عمداً کوتاه است؛ هر آیتم با دقت انتخاب شده. قیمت‌ها به تومان هستند.</p>
+  </section>
+
+  <div class="tools">
+    <div class="tabs" role="group" aria-label="دسته‌بندی منو"></div>
+    <input class="search" type="search" placeholder="جستجو در منو، مثلاً لاته یا کیک" aria-label="جستجو در منو">
+  </div>
+
+  <div class="list" aria-live="polite"></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>تمام آیتم‌ها و قیمت‌ها فرضی و بخشی از یک پروژه مفهومی هستند. اگر به آلرژی غذایی حساسیت دارید، پیش از سفارش به باریستا اطلاع دهید.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var menu = [
+    { id: 'hot', title: 'قهوه گرم', items: [
+      { n: 'اسپرسو', d: 'شات تک یا دبل از دانه تک‌خاستگاه، با عطر شکلات تلخ.', p: 85000 },
+      { n: 'آمریکانو', d: 'اسپرسو با آب داغ؛ سبک و روشن.', p: 90000 },
+      { n: 'کاپوچینو', d: 'اسپرسو، شیر بخارداده و فوم غلیظ.', p: 115000 },
+      { n: 'لاته ابریشمی', d: 'اسپرسو با شیر نرم و طرح دست‌ساز روی فوم.', p: 125000, t: 'منتخب' },
+      { n: 'فلت‌وایت', d: 'دو شات اسپرسو با شیر ریز بافت، قوی‌تر از لاته.', p: 130000 },
+      { n: 'موکا', d: 'اسپرسو، شکلات تلخ و شیر بخارداده.', p: 135000 },
+      { n: 'قهوه فیلتر', d: 'دم‌آوری روز با روش V60؛ از باریستا بپرسید امروز کدام دانه است.', p: 120000 }
+    ]},
+    { id: 'cold', title: 'قهوه سرد', items: [
+      { n: 'آیس لاته', d: 'اسپرسو، شیر سرد و یخ.', p: 130000 },
+      { n: 'آیس آمریکانو', d: 'اسپرسو روی یخ و آب؛ تمیز و خنک.', p: 95000 },
+      { n: 'کلد برو', d: 'دم‌آوری سرد ۱۸ ساعته، شیرین‌تر و ملایم‌تر.', p: 140000, t: 'منتخب' },
+      { n: 'اسپرسو تونیک', d: 'اسپرسو، تونیک و یک برش پرتقال.', p: 140000 }
+    ]},
+    { id: 'other', title: 'نوشیدنی‌ها', items: [
+      { n: 'هات‌چاکلت', d: 'شکلات تلخ ذوب‌شده با شیر داغ.', p: 125000 },
+      { n: 'ماچا لاته', d: 'ماچای ژاپنی با شیر بخارداده.', p: 145000 },
+      { n: 'چای دم‌کرده', d: 'چای گیلان، دم‌آوری در قوری کوچک.', p: 70000 },
+      { n: 'لیموناد نعنا', d: 'لیموی تازه، نعنا و سودا.', p: 100000 }
+    ]},
+    { id: 'dessert', title: 'دسر', items: [
+      { n: 'کیک شکلات تلخ', d: 'کیک کاکائویی با گاناش شکلات تلخ.', p: 160000, t: 'منتخب' },
+      { n: 'چیزکیک بدون پخت', d: 'پنیر خامه‌ای و پایه بیسکویتی؛ با سس میوه‌های قرمز.', p: 165000 },
+      { n: 'کروسان کره‌ای', d: 'هر صبح پخته می‌شود؛ تا اتمام موجودی.', p: 105000 },
+      { n: 'کوکی گردو', d: 'کوکی نرم با تکه‌های شکلات و گردو.', p: 75000 }
+    ]}
+  ];
+
+  var tabsBox = document.querySelector('.tabs');
+  var list = document.querySelector('.list');
+  var search = document.querySelector('.search');
+  var active = 'all';
+
+  function fa(n) { return n.toLocaleString('fa-IR'); }
+
+  function tabs() {
+    var all = [{ id: 'all', title: 'همه' }].concat(menu);
+    tabsBox.innerHTML = '';
+    all.forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tab';
+      b.textContent = c.title;
+      b.setAttribute('aria-pressed', String(c.id === active));
+      b.addEventListener('click', function () {
+        active = c.id;
+        tabs();
+        render();
+      });
+      tabsBox.appendChild(b);
+    });
+  }
+
+  function render() {
+    var q = search.value.trim();
+    var html = '';
+    menu.forEach(function (c) {
+      if (active !== 'all' && active !== c.id) return;
+      var rows = c.items.filter(function (i) {
+        return !q || i.n.indexOf(q) > -1 || i.d.indexOf(q) > -1;
+      });
+      if (!rows.length) return;
+      html += '<section class="group" aria-label="' + c.title + '"><h2>' + c.title + '</h2><ul>';
+      rows.forEach(function (i) {
+        html += '<li class="item"><b>' + i.n + (i.t ? '<span class="tag">' + i.t + '</span>' : '') + '</b>' +
+          '<span class="price">' + fa(i.p) + '<small>تومان</small></span><p>' + i.d + '</p></li>';
+      });
+      html += '</ul></section>';
+    });
+    list.innerHTML = html || '<p class="empty">موردی پیدا نشد. عبارت دیگری را جستجو کنید یا دسته «همه» را انتخاب کنید.</p>';
+  }
+
+  search.addEventListener('input', render);
+  tabs();
+  render();
+})();
+</script>
+<script id="tw-back">(function(){try{if(document.getElementById("tw-back-host"))return;
+var up=/\/demos\/noma\//.test(location.pathname)?"../../":"../",ref=document.referrer,saved="";
+try{if(ref&&ref.indexOf("/demos/")<0)sessionStorage.setItem("tw_back",ref);saved=sessionStorage.getItem("tw_back")||""}catch(e){}
+var host=document.createElement("div");host.id="tw-back-host";var r=host.attachShadow({mode:"open"});
+r.innerHTML='<style>a{all:initial;box-sizing:border-box;position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:2147483647;display:inline-flex;align-items:center;gap:8px;padding:11px 20px 11px 18px;border-radius:999px;font:800 14px/1.2 Vazirmatn,Tahoma,system-ui,sans-serif;direction:rtl;color:#fff;text-decoration:none;cursor:pointer;background:rgba(18,18,20,.38);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 10px 28px rgba(0,0,0,.3);text-shadow:0 1px 2px rgba(0,0,0,.55);transition:transform .25s,background .25s}a:hover{transform:translateY(-2px);background:rgba(18,18,20,.55)}a:focus-visible{outline:2px solid #fff;outline-offset:3px}svg{width:16px;height:16px;flex:none}</style><a href="" id="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>بازگشت به سایت</a>';
+r.getElementById("b").href=saved?saved.split("#")[0]+"#digital-menu":(up+"TachyWeb.html#digital-menu");
+(document.body||document.documentElement).appendChild(host)}catch(e){}})();</script>
+</body>
+</html>
